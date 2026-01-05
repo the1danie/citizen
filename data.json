@@ -1,0 +1,135 @@
+[
+  {
+    "id": 101,
+    "category": "Вывоз мусора",
+    "address": "ул. Абая, 45",
+    "status": "В работе",
+    "created_at": "2025-11-01",
+    "description": "Не вывезен мусор с контейнерной площадки",
+    "latitude": 53.2205,
+    "longitude": 63.6283,
+    "photo": "https://via.placeholder.com/400x300?text=Вывоз+мусора"
+  },
+  {
+    "id": 102,
+    "category": "Освещение улиц",
+    "address": "пр. Аль-Фараби, 10",
+    "status": "Решено",
+    "created_at": "2025-10-28",
+    "description": "Не горит фонарь во дворе",
+    "latitude": 53.2156,
+    "longitude": 63.6209,
+    "photo": "https://via.placeholder.com/400x300?text=Освещение"
+  },
+  {
+    "id": 103,
+    "category": "Дорожное покрытие",
+    "address": "ул. Сатпаева, 22",
+    "status": "В работе",
+    "created_at": "2025-11-05",
+    "description": "Яма на проезжей части",
+    "latitude": 53.2250,
+    "longitude": 63.6350,
+    "photo": "https://via.placeholder.com/400x300?text=Дорога"
+  },
+  {
+    "id": 104,
+    "category": "Вывоз мусора",
+    "address": "ул. Гагарина, 15",
+    "status": "Отклонено",
+    "created_at": "2025-10-25",
+    "description": "Переполненные контейнеры",
+    "latitude": 53.2100,
+    "longitude": 63.6150,
+    "photo": "https://via.placeholder.com/400x300?text=Мусор"
+  },
+  {
+    "id": 105,
+    "category": "Освещение улиц",
+    "address": "пр. Республики, 8",
+    "status": "Решено",
+    "created_at": "2025-10-20",
+    "description": "Отсутствует освещение на пешеходной дорожке",
+    "latitude": 53.2300,
+    "longitude": 63.6400,
+    "photo": "https://via.placeholder.com/400x300?text=Фонарь"
+  },
+  {
+    "id": 106,
+    "category": "Озеленение",
+    "address": "ул. Байтурсынова, 30",
+    "status": "В работе",
+    "created_at": "2025-11-03",
+    "description": "Необходима посадка деревьев",
+    "latitude": 53.2180,
+    "longitude": 63.6250,
+    "photo": "https://via.placeholder.com/400x300?text=Озеленение"
+  },
+  {
+    "id": 107,
+    "category": "Дорожное покрытие",
+    "address": "ул. Кабанбай батыра, 12",
+    "status": "Решено",
+    "created_at": "2025-10-15",
+    "description": "Трещины на тротуаре",
+    "latitude": 53.2120,
+    "longitude": 63.6180,
+    "photo": "https://via.placeholder.com/400x300?text=Тротуар"
+  },
+  {
+    "id": 108,
+    "category": "Вывоз мусора",
+    "address": "пр. Абая, 100",
+    "status": "В работе",
+    "created_at": "2025-11-07",
+    "description": "Мусор не вывозится регулярно",
+    "latitude": 53.2220,
+    "longitude": 63.6300,
+    "photo": "https://via.placeholder.com/400x300?text=Контейнеры"
+  },
+  {
+    "id": 109,
+    "category": "Освещение улиц",
+    "address": "ул. Пушкина, 5",
+    "status": "Отклонено",
+    "created_at": "2025-10-10",
+    "description": "Не работает уличное освещение",
+    "latitude": 53.2080,
+    "longitude": 63.6120,
+    "photo": "https://via.placeholder.com/400x300?text=Освещение+2"
+  },
+  {
+    "id": 110,
+    "category": "Озеленение",
+    "address": "ул. Жамбыла, 18",
+    "status": "Решено",
+    "created_at": "2025-09-28",
+    "description": "Обрезка деревьев",
+    "latitude": 53.2160,
+    "longitude": 63.6220,
+    "photo": "https://via.placeholder.com/400x300?text=Деревья"
+  },
+  {
+    "id": 111,
+    "category": "Дорожное покрытие",
+    "address": "пр. Нурсултана Назарбаева, 50",
+    "status": "В работе",
+    "created_at": "2025-11-08",
+    "description": "Разрушенное покрытие на парковке",
+    "latitude": 53.2280,
+    "longitude": 63.6420,
+    "photo": "https://via.placeholder.com/400x300?text=Парковка"
+  },
+  {
+    "id": 112,
+    "category": "Вывоз мусора",
+    "address": "ул. Толе би, 25",
+    "status": "Решено",
+    "created_at": "2025-10-30",
+    "description": "Установка дополнительных контейнеров",
+    "latitude": 53.2140,
+    "longitude": 63.6160,
+    "photo": "https://via.placeholder.com/400x300?text=Контейнеры+2"
+  }
+]
+
